@@ -1,0 +1,11 @@
+{
+  "name": "AlternaCraft",
+  "version": "1.20.1",
+  "type": "release",
+  "server": {
+    "ip": "alerna.azurhost.top",
+    "port": 26301
+  },
+  "news": "https://alerna.azurhost.top/launcher/news.json",
+  "icon": "https://i.postimg.cc/KYW2G63v/minecraft-titlea.png"
+}
